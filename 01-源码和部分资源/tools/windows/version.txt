@@ -1,0 +1,11 @@
+VSVersionInfo(
+    ffi=FixedFileInfo(filevers=(1, 8, 4, 0), prodvers=(1, 8, 4, 0),
+        mask=0x3f, flags=0, OS=0x40004, fileType=1, subtype=0, date=(0, 0)),
+    kids=[StringFileInfo([StringTable('080404B0', [
+        StringStruct('FileDescription', 'MaaTavernBot 修改版'),
+        StringStruct('FileVersion', '1.8.4.0'),
+        StringStruct('InternalName', 'MaaTavernBot'),
+        StringStruct('OriginalFilename', 'MaaTavernBot.exe'),
+        StringStruct('ProductName', 'MaaTavernBot'),
+        StringStruct('ProductVersion', '1.8.4')])]),
+        VarFileInfo([VarStruct('Translation', [2052, 1200])])])

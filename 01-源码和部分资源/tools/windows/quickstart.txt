@@ -1,0 +1,25 @@
+MaaTavernBot v1.8.4 修改版  |  Windows 64 位
+
+首次使用
+
+1. 把整个 ZIP 解压到可写文件夹。保留 MaaTavernBot.exe 旁边的 _internal 文件夹。
+2. 先关闭旧版脚本，再双击 MaaTavernBot.exe。无需安装 Python。
+3. 请自行安装 MuMu 和炉石传说。打开模拟器，开启 ADB 调试，建议使用中文游戏界面、横屏 1600×900、DPI 240。
+4. 在「设置」里确认模拟器的 ADB 端口并连接，确认设备无误后再开始。
+5. 微信通知默认不发送。如需使用，在设置中填写自己的 PushPlus Token，保存后发送测试消息。
+
+常见问题
+
+• 只有下载的 ZIP 名称包含 Windows-x64 才是本版本的运行包。GitHub 的 Source code 是源码。
+• 如果找不到组件，请先确认完整解压并保留 _internal。不要从压缩包中直接打开 EXE。
+• 自动开机仅适用于 D:\MuMuPlayer\nx_main\MuMuManager.exe、0 号设备和端口 16384。其他安装位置请手动开机。
+• 设置和运行日志会写到程序旁的 .maa 目录。不要公开分享个人设置、Token 和运行日志。
+• 软件内检查更新仍指向上游。获取修改版更新请回到下载本压缩包的 GitHub Releases 页面。
+• 如需离线检查，在解压目录的 PowerShell 运行 .\MaaTavernBot.exe --self-test，稍等片刻后查看 self-test-*.txt。
+  最后一行 PASS 表示界面和样图识别测试通过。此检查不会连接模拟器、发送通知或操作游戏。
+
+本修改版基于 MaaTavernBot，作者与原项目信息见下方原项目链接及 docs\DISCLAIMER.md。
+https://github.com/0079527007/MaaTavernBot
+原项目对代码标注 AGPL-3.0。对应源码请在同一版本的 GitHub Release 中获取。
+本包未做数字签名，仅供学习交流。游戏自动化可能导致账号被限制或封禁。
+详细用法见 docs\USAGE.md。相关许可文本见 licenses 目录。
